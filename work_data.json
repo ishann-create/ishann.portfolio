@@ -94,27 +94,6 @@
               "status": "Live"
             },
             {
-              "id": "deal-sense",
-              "slug": "deal-sense",
-              "title": "Deal Sense",
-              "summary": "An Indian e-commerce deal aggregator pulling live prices across Amazon, Flipkart, Myntra and AJIO, so you stop overpaying.",
-              "description": "Deal aggregator across major Indian shopping sites.",
-              "tech": [
-                "React",
-                "Live APIs",
-                "E-commerce"
-              ],
-              "githubUrl": null,
-              "liveUrl": null,
-              "image": null,
-              "featured": false,
-              "published": true,
-              "sortOrder": 4,
-              "year": 2026,
-              "role": "Frontend / UI Design",
-              "status": "In progress"
-            },
-            {
               "id": "brew-butter",
               "slug": "brew-butter",
               "title": "Brew&Butter",
@@ -130,31 +109,10 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 5,
+              "sortOrder": 4,
               "year": 2026,
               "role": "Consultant / Builder",
               "status": "Demo"
-            },
-            {
-              "id": "diet-soda",
-              "slug": "diet-soda",
-              "title": "Diet Soda",
-              "summary": "A D2C landing page concept for a zero-sugar soda brand, with bold berry and lime flavors built around a clean product showcase.",
-              "description": "D2C landing page concept.",
-              "tech": [
-                "React",
-                "D2C",
-                "Landing Page"
-              ],
-              "githubUrl": null,
-              "liveUrl": "https://sodacode.lovable.app/",
-              "image": null,
-              "featured": false,
-              "published": true,
-              "sortOrder": 6,
-              "year": 2026,
-              "role": "Frontend / UI Design",
-              "status": "Concept"
             },
             {
               "id": "anime-verse",
@@ -172,7 +130,7 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 7,
+              "sortOrder": 5,
               "year": 2026,
               "role": "Frontend / UI Design",
               "status": "Concept"
