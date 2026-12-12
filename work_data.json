@@ -31,6 +31,48 @@
           "sectionTitle": "projects",
           "items": [
             {
+              "id": "algolens-ai",
+              "slug": "algolens-ai",
+              "title": "AlgoLens AI",
+              "summary": "A hackathon build that reviews coding problems, flags hidden flaws and checks whether the difficulty rating fits the solution.",
+              "description": "AI-assisted review for programming problems.",
+              "tech": [
+                "React",
+                "AI",
+                "Algorithms"
+              ],
+              "githubUrl": null,
+              "liveUrl": "https://hackthon02.vercel.app/",
+              "image": null,
+              "featured": false,
+              "published": true,
+              "sortOrder": 1,
+              "year": 2026,
+              "role": "Frontend / UI Design",
+              "status": "Live"
+            },
+            {
+              "id": "forehead-capital",
+              "slug": "forehead-capital",
+              "title": "Forehead Capital",
+              "summary": "Hold your phone to your forehead and guess the startup from your friends’ clues before the runway runs out.",
+              "description": "A startup guessing game with a daily solo challenge.",
+              "tech": [
+                "JavaScript",
+                "HTML",
+                "CSS"
+              ],
+              "githubUrl": null,
+              "liveUrl": "https://forehead-capital.vercel.app/",
+              "image": null,
+              "featured": false,
+              "published": true,
+              "sortOrder": 2,
+              "year": 2026,
+              "role": "Frontend / UI Design",
+              "status": "Live"
+            },
+            {
               "id": "aeonis",
               "slug": "aeonis",
               "title": "Aeonis",
@@ -46,7 +88,7 @@
               "image": null,
               "featured": true,
               "published": true,
-              "sortOrder": 1,
+              "sortOrder": 3,
               "year": 2026,
               "role": "Frontend / UI Design",
               "status": "Live"
@@ -67,7 +109,7 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 2,
+              "sortOrder": 4,
               "year": 2026,
               "role": "Frontend / UI Design",
               "status": "In progress"
@@ -88,7 +130,7 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 3,
+              "sortOrder": 5,
               "year": 2026,
               "role": "Consultant / Builder",
               "status": "Demo"
@@ -109,7 +151,7 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 4,
+              "sortOrder": 6,
               "year": 2026,
               "role": "Frontend / UI Design",
               "status": "Concept"
@@ -130,7 +172,7 @@
               "image": null,
               "featured": false,
               "published": true,
-              "sortOrder": 5,
+              "sortOrder": 7,
               "year": 2026,
               "role": "Frontend / UI Design",
               "status": "Concept"
