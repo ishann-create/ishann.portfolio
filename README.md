@@ -1,4 +1,14 @@
-# Ishan Mondal — Portfolio
+<div align="center">
+
+<img src="docs/banner.svg" alt="Ishan Mondal: Portfolio: frontend, UI/UX and data" width="100%">
+
+<img src="https://img.shields.io/badge/HTML-14100e?style=for-the-badge&labelColor=14100e&color=f472b6" alt="HTML"> <img src="https://img.shields.io/badge/Tailwind-14100e?style=for-the-badge&labelColor=14100e&color=f472b6" alt="Tailwind"> <img src="https://img.shields.io/badge/JavaScript-14100e?style=for-the-badge&labelColor=14100e&color=f472b6" alt="JavaScript">
+
+</div>
+
+![Ishan Mondal screenshot](docs/screenshot.png)
+
+---
 
 Personal portfolio for Ishan Mondal (frontend, UI/UX and data for D2C brands). Dark retro-future visual style, inspired by the design of ohsh.in.
 
